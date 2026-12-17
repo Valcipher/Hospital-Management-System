@@ -1,2 +1,7 @@
-# Hospital-Management-System
-A console-based Hospital Management System built using Python and SQLite to manage patient records, doctor details, appointments, and hospital data through CRUD operations.
+# Hospital Management System
+
+Requires Python 3.8+. No packages to install (SQLite is built in).
+
+    python main.py
+
+`hospital.db` is created with sample data on first run. Delete it to reset.
